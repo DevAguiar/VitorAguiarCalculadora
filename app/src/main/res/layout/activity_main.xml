@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@android:color/darker_gray"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/tvDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textSize="32sp"
+        android:textAlignment="textEnd"
+        android:padding="16dp"
+        android:background="@android:color/white"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="20dp" />
+
+
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*"
+        android:shrinkColumns="*">
+
+        <!-- Primeira linha: botões financeiros -->
+        <TableRow>
+            <Button
+                android:id="@+id/btnN"
+                android:text="n"
+                android:textSize="14sp"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnI"
+                android:text="i"
+                android:textSize="14sp"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnPV"
+                android:text="PV"
+                android:textSize="14sp"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnFV"
+                android:text="FV"
+                android:textSize="14sp"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnCHS"
+                android:text="CHS"
+                style="@style/CalculatorButton"
+                android:textSize="14sp"
+                android:layout_margin="2dp"/>
+        </TableRow>
+
+        <!-- Segunda linha -->
+        <TableRow>
+            <Button
+                android:id="@+id/btn7"
+                android:text="7"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btn8"
+                android:text="8"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btn9"
+                android:text="9"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnDivide"
+                android:text="÷"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnClear"
+                android:text="CLR"
+                android:layout_margin="2dp"/>
+        </TableRow>
+
+        <!-- Terceira linha -->
+        <TableRow>
+            <Button
+                android:id="@+id/btn4"
+                android:text="4"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btn5"
+                android:text="5"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btn6"
+                android:text="6"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnMultiply"
+                android:text="×"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnEnter"
+                android:text="ENTER"
+                android:layout_margin="2dp"
+                android:layout_span="1"/>
+        </TableRow>
+
+        <!-- Quarta linha -->
+        <TableRow>
+            <Button
+                android:id="@+id/btn1"
+                android:text="1"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btn2"
+                android:text="2"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btn3"
+                android:text="3"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnSubtract"
+                android:text="-"
+                android:layout_margin="2dp"/>
+            <!-- Célula vazia para manter o layout -->
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"/>
+        </TableRow>
+
+        <!-- Quinta linha -->
+        <TableRow>
+            <Button
+                android:id="@+id/btn0"
+                android:text="0"
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnDecimal"
+                android:text="."
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnEquals"
+                android:text="="
+                android:layout_margin="2dp"/>
+            <Button
+                android:id="@+id/btnAdd"
+                android:text="+"
+                android:layout_margin="2dp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="0dp"/>
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
